@@ -1,11 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.29009.5
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Whoami", "Whoami\Whoami.csproj", "{23DF326E-0FCD-4F7D-A106-0972A69CF400}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Whoami", "src\Whoami\Whoami.csproj", "{23DF326E-0FCD-4F7D-A106-0972A69CF400}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Whoami.Tests", "Whoami.Tests\Whoami.Tests.csproj", "{02F74213-C6BF-4452-B239-A9A41941A8AF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Whoami.Tests", "tests\Whoami.Tests\Whoami.Tests.csproj", "{02F74213-C6BF-4452-B239-A9A41941A8AF}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
