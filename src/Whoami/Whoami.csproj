@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <Copyright>A29b</Copyright>
     <Description>Whoami provide Identity which is based date and time.</Description>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
@@ -9,7 +9,7 @@
     <PackageTags>Identity Random Generator</PackageTags>
     <Authors>A29b</Authors>
     <Company>A29b</Company>
-    <Version>1.0.2</Version>
+    <Version>1.1.0</Version>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
   </PropertyGroup>
 
