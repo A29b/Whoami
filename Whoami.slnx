@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Whoami/Whoami.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Whoami.Tests/Whoami.Tests.csproj" />
+  </Folder>
+</Solution>
