@@ -1,3 +1,4 @@
 {
-    "dotnet.defaultSolution": "Whoami.slnx"
+    "dotnet.defaultSolution": "Whoami.slnx",
+    "git.pruneOnFetch": true
 }
